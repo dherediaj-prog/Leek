@@ -1,8 +1,8 @@
 ﻿#pragma once
-#include <stddef.h>
+#include <cstddef>
 #include "HidAction.h"
 
-template <size_t Capacity = 64>
+template <std::size_t Capacity = 64>
 class CommandQueue {
 public:
     bool enqueue(const HidAction& action) {
@@ -28,11 +28,11 @@ public:
     }
 
     bool isEmpty() const { return count_ == 0; }
-    size_t size() const { return count_; }
+    std::size_t size() const { return count_; }
 
 private:
     HidAction buffer_[Capacity];
-    size_t head_ = 0;
-    size_t tail_ = 0;
-    size_t count_ = 0;
+    std::size_t head_ = 0;
+    std::size_t tail_ = 0;
+    std::size_t count_ = 0;
 };

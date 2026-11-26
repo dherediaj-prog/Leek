@@ -1,8 +1,10 @@
 ﻿#pragma once
-#include "CommandQueue.h"
-#include "HidKeyboard.h"
+#include <cstddef>
+#include <cstdint>
+#include "features/hid/CommandQueue.h"
+#include "features/hid/HidKeyboard.h"
 
-template <size_t Capacity>
+template <std::size_t Capacity>
 class MacroExecutionSystem {
 public:
     bool enabled = true;

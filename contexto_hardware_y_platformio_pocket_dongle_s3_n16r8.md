@@ -105,7 +105,7 @@ lib_deps =
 
 ---
 
-## 5. Código Base Verificado (`src/main.cpp`)
+## 5. Código Base Verificado (`src/features/app/main.cpp`)
 
 Este código inicializa correctamente el USB Serial, verifica la PSRAM, lee el botón `GPIO 0` y dibuja en orientación horizontal (`160×80`) sin errores de offset ni colores invertidos usando `Arduino_GFX_Library`:
 
