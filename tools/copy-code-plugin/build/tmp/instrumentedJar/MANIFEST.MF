@@ -1,0 +1,14 @@
+Manifest-Version: 1.0
+Created-By: Gradle 9.6.0
+Version: 1.0.2
+Build-JVM: 25.0.4.1 (JetBrains s.r.o. 25.0.4.1+1-b635.79)
+Build-OS: Windows 11 10.0 amd64
+Build-Plugin: IntelliJ Platform Gradle Plugin
+Build-Plugin-Version: 2.20.1
+Platform-Type: CL
+Platform-Version: 2026.3.0.2
+Platform-Build: 263.7307.347
+Kotlin-Available: true
+Kotlin-Stdlib-Bundled: true
+Kotlin-Version: 2.4.21
+

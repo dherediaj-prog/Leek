@@ -1,0 +1,18 @@
+<idea-plugin>
+  <version>1.0.2</version>
+  <id>local.leek.copyselectedcode</id>
+  <name>Copy Selected Code</name>
+  <vendor>Local</vendor>
+  <description>Copies selected project files, with project-relative paths, to the clipboard.</description>
+  <idea-version since-build="263" />
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <notificationGroup id="Copy Selected Code" displayType="BALLOON" />
+  </extensions>
+  <actions>
+    <action id="local.leek.copyselectedcode.CopySelectedFiles" class="local.leek.copyselectedcode.CopySelectedFilesAction" text="Copy Selected Code (with Project Paths)" description="Copy the contents of selected files with project-relative paths">
+      <add-to-group group-id="ProjectViewPopupMenu" anchor="last" />
+      <add-to-group group-id="ToolsMenu" anchor="last" />
+    </action>
+  </actions>
+</idea-plugin>
